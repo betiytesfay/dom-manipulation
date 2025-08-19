@@ -155,7 +155,7 @@ submit.style.width = "60px";
 submit.style.cursor = "pointer";
 box.append(submit)
 form.addEventListener('submit', (e) => {
-  e.preventDefault(); // prevent page reload
+  e.preventDefault();
   console.log({
     firstName: firstNameInput.value,
     lastName: lastNameInput.value,
